@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 14" width="365" height="14" role="img" aria-label="">
+  <line x1="0" y1="7" x2="345" y2="7" stroke="#c0c0c0" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="351" y="1" width="12" height="12" fill="#c0c0c0">
+    <animate attributeName="opacity" values="1;0.15" keyTimes="0;0.5" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+</svg>
